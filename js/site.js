@@ -43,13 +43,4 @@
     });
   }
 
-  var form = document.getElementById("quote-form");
-  if (form) {
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var box = document.getElementById("form-success");
-      form.classList.add("hidden");
-      if (box) box.classList.remove("hidden");
-    });
-  }
 })();
